@@ -2,7 +2,7 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
-	(uuid "728079cf-e494-4661-aa6f-f9e4e790474f")
+	(uuid "f888ce32-b48a-4ef0-9dab-291d476d1ac5")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Connector:Conn_01x02_Pin"
@@ -319,7 +319,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "limit_switch_4"
 			(at 55.245 68.58 0)
 			(effects
 				(font
@@ -387,7 +387,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "limit_switch_1"
 			(at 55.245 38.1 0)
 			(effects
 				(font
@@ -455,7 +455,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "limit_switch_3"
 			(at 55.245 58.42 0)
 			(effects
 				(font
@@ -523,7 +523,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "limit_switch_2"
 			(at 55.245 48.26 0)
 			(effects
 				(font

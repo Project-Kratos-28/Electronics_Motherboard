@@ -494,7 +494,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x05_Pin"
+		(property "Value" "arm_conn_set_3"
 			(at 112.395 76.2 0)
 			(effects
 				(font
@@ -571,7 +571,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x05_Pin"
+		(property "Value" "arm_conn_set_1"
 			(at 112.395 40.64 0)
 			(effects
 				(font
@@ -648,7 +648,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x05_Pin"
+		(property "Value" "arm_conn_set_2"
 			(at 112.395 58.42 0)
 			(effects
 				(font

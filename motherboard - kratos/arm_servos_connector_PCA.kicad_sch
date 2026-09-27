@@ -2344,7 +2344,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "arm_servo_7"
 			(at 142.24 101.5999 0)
 			(effects
 				(font
@@ -2417,7 +2417,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "arm_servo_5"
 			(at 142.24 83.8199 0)
 			(effects
 				(font
@@ -2863,7 +2863,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "arm_servo_2"
 			(at 142.24 57.1499 0)
 			(effects
 				(font
@@ -2936,7 +2936,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "arm_servo_1"
 			(at 142.24 48.2599 0)
 			(effects
 				(font
@@ -3141,7 +3141,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "arm_servo_6"
 			(at 142.24 92.7099 0)
 			(effects
 				(font
@@ -3214,7 +3214,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "arm_servo_3"
 			(at 142.24 66.0399 0)
 			(effects
 				(font
@@ -3287,7 +3287,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "arm_servo_4"
 			(at 142.24 74.9299 0)
 			(effects
 				(font

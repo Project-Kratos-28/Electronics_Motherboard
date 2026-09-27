@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "NUCLEO-H753ZI")(type "KiCad")(uri "C:/Users/VK/Downloads/NUCLEO-H753ZI")(options "")(descr ""))
+)

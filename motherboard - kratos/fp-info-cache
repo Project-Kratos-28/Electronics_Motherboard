@@ -1,4 +1,4 @@
-24746318425338979
+24748106182749545
 815 (1)
 MODULE_815
 
@@ -68550,6 +68550,13 @@ threaded screw
 0
 4
 1
+NUCLEO-H753ZI
+MODULE_NUCLEO-H753ZI
+
+
+0
+244
+244
 NetTie
 NetTie-2_SMD_Pad0.5mm
 Net tie, 2 pin, 0.5mm square SMD pads

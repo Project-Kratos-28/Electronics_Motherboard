@@ -574,7 +574,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x05_Pin"
+		(property "Value" "drive_conn_set_2"
 			(at 106.045 49.53 0)
 			(effects
 				(font
@@ -651,7 +651,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x05_Pin"
+		(property "Value" "drive_conn_set_1"
 			(at 106.045 31.75 0)
 			(effects
 				(font
@@ -728,7 +728,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x05_Pin"
+		(property "Value" "drive_conn_set_3"
 			(at 106.045 67.31 0)
 			(effects
 				(font
@@ -805,7 +805,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x05_Pin"
+		(property "Value" "drive_conn_set_4"
 			(at 106.045 85.09 0)
 			(effects
 				(font
