@@ -534,7 +534,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x04_Pin"
+		(property "Value" "AB_enc_conn_4"
 			(at 105.41 80.0099 0)
 			(effects
 				(font
@@ -543,7 +543,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
 			(at 104.14 80.01 0)
 			(effects
 				(font
@@ -610,7 +610,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x04_Pin"
+		(property "Value" "AB_enc_conn_2"
 			(at 105.41 57.1499 0)
 			(effects
 				(font
@@ -619,7 +619,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
 			(at 104.14 57.15 0)
 			(effects
 				(font
@@ -686,7 +686,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x04_Pin"
+		(property "Value" "AB_enc_conn_3"
 			(at 105.41 68.5799 0)
 			(effects
 				(font
@@ -695,7 +695,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
 			(at 104.14 68.58 0)
 			(effects
 				(font
@@ -762,7 +762,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x04_Pin"
+		(property "Value" "AB_enc_conn_1"
 			(at 105.41 44.4499 0)
 			(effects
 				(font
@@ -771,7 +771,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
 			(at 104.14 44.45 0)
 			(effects
 				(font

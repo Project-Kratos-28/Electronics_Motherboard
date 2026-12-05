@@ -1,4 +1,4 @@
-24739182076218737
+24748106182749545
 815 (1)
 MODULE_815
 
@@ -65862,6 +65862,27 @@ Yellow 5381 Series LED
 0
 2
 2
+Library for kratos stuff
+Buck rated 20A adjustable Vout
+
+
+0
+4
+4
+Library for kratos stuff
+I2C multiplexer
+
+
+0
+24
+24
+Library for kratos stuff
+buck rated 5A
+
+
+0
+4
+4
 Module
 A20_OLINUXINO_LIME2
 A20 Olinuxino LIME2, 1.2GHz, 512-1024MB RAM, Micro-SD, NAND or eMMC, 1000Mbit Ethernet
@@ -68529,6 +68550,13 @@ threaded screw
 0
 4
 1
+NUCLEO-H753ZI
+MODULE_NUCLEO-H753ZI
+
+
+0
+244
+244
 NetTie
 NetTie-2_SMD_Pad0.5mm
 Net tie, 2 pin, 0.5mm square SMD pads
@@ -99525,3 +99553,10 @@ Varistor VF
 0
 2
 2
+kratos_motherboard
+Untitled
+
+
+0
+0
+0

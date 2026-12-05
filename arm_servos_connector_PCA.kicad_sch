@@ -2344,7 +2344,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "arm_servo_7"
 			(at 142.24 101.5999 0)
 			(effects
 				(font
@@ -2353,7 +2353,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical"
 			(at 140.97 100.33 0)
 			(effects
 				(font
@@ -2417,7 +2417,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "arm_servo_5"
 			(at 142.24 83.8199 0)
 			(effects
 				(font
@@ -2426,7 +2426,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical"
 			(at 140.97 82.55 0)
 			(effects
 				(font
@@ -2863,7 +2863,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "arm_servo_2"
 			(at 142.24 57.1499 0)
 			(effects
 				(font
@@ -2872,7 +2872,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical"
 			(at 140.97 55.88 0)
 			(effects
 				(font
@@ -2936,7 +2936,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "arm_servo_1"
 			(at 142.24 48.2599 0)
 			(effects
 				(font
@@ -2945,7 +2945,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical"
 			(at 140.97 46.99 0)
 			(effects
 				(font
@@ -3141,7 +3141,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "arm_servo_6"
 			(at 142.24 92.7099 0)
 			(effects
 				(font
@@ -3150,7 +3150,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical"
 			(at 140.97 91.44 0)
 			(effects
 				(font
@@ -3214,7 +3214,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "arm_servo_3"
 			(at 142.24 66.0399 0)
 			(effects
 				(font
@@ -3223,7 +3223,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical"
 			(at 140.97 64.77 0)
 			(effects
 				(font
@@ -3287,7 +3287,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "arm_servo_4"
 			(at 142.24 74.9299 0)
 			(effects
 				(font
@@ -3296,7 +3296,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical"
 			(at 140.97 73.66 0)
 			(effects
 				(font
