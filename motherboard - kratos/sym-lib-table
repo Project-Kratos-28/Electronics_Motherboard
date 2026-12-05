@@ -1,0 +1,8 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "NUCLEO-H753ZI")(type "KiCad")(uri "${KIPRJMOD}/NUCLEO-H753ZI.kicad_sym")(options "")(descr ""))
+  (lib (name "Bus_servo_adapter")(type "KiCad")(uri "${KIPRJMOD}/Bus_servo_adapter.kicad_sym")(options "")(descr ""))
+  (lib (name "kratos_local")(type "KiCad")(uri "${KIPRJMOD}/kratos_local.kicad_sym")(options "")(descr ""))
+  (lib (name "kratos_stuff")(type "KiCad")(uri "${KIPRJMOD}/kratos_stuff.kicad_sym")(options "")(descr ""))
+  (lib (name "PCA")(type "KiCad")(uri "${KIPRJMOD}/PCA.kicad_sym")(options "")(descr ""))
+)

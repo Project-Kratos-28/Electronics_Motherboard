@@ -169,7 +169,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(global_label "5V"
+	(global_label "GND"
 		(shape input)
 		(at 59.69 73.66 0)
 		(fields_autoplaced yes)
@@ -191,7 +191,7 @@
 			)
 		)
 	)
-	(global_label "5V"
+	(global_label "GND"
 		(shape input)
 		(at 59.69 53.34 0)
 		(fields_autoplaced yes)
@@ -213,7 +213,7 @@
 			)
 		)
 	)
-	(global_label "5V"
+	(global_label "GND"
 		(shape input)
 		(at 59.69 63.5 0)
 		(fields_autoplaced yes)
@@ -235,7 +235,7 @@
 			)
 		)
 	)
-	(global_label "5V"
+	(global_label "GND"
 		(shape input)
 		(at 59.69 43.18 0)
 		(fields_autoplaced yes)

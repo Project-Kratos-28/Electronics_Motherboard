@@ -761,14 +761,6 @@
 		(uuid "4e3479e5-6eec-410d-9180-0054b7aa79da")
 	)
 	(no_connect
-		(at 116.84 69.85)
-		(uuid "5573e102-d994-4606-a4f6-285818c36923")
-	)
-	(no_connect
-		(at 116.84 57.15)
-		(uuid "658d65b4-527b-4a85-96c2-983ed1db03d0")
-	)
-	(no_connect
 		(at 116.84 67.31)
 		(uuid "ac441ea9-e57f-46b7-887d-f1e60b088a1b")
 	)
@@ -1444,6 +1436,28 @@
 	)
 	(global_label "3V3"
 		(shape bidirectional)
+		(at 116.84 69.85 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c1bb0dc2-1d1a-4412-ba1b-a426c6dc2c8c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.84 69.85 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
 		(at 160.02 45.72 180)
 		(fields_autoplaced yes)
 		(effects
@@ -1477,6 +1491,28 @@
 		(uuid "d319dbd1-2134-4b5d-97b0-5a2fb264592b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 143.5259 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 116.84 57.15 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e1275fbc-0e5e-4550-8403-f188c3c9e1e7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.84 57.15 180)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1770,7 +1806,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "83d35c70-07dd-470f-8c23-4ed0987f022b")
 		(property "Reference" "J31"
 			(at 166.37 58.4199 0)
@@ -1782,7 +1817,7 @@
 			)
 		)
 		(property "Value" "abs_enc_conn_6"
-			(at 166.37 60.9599 0)
+			(at 167.132 60.706 0)
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -292,14 +292,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(no_connect
-		(at 116.84 83.82)
-		(uuid "48db38d6-4d99-4ecb-b610-192e5bc95a20")
-	)
-	(no_connect
-		(at 116.84 86.36)
-		(uuid "d7ec9923-75ac-48c2-bc54-3803633c83ea")
-	)
 	(global_label "GND"
 		(shape input)
 		(at 116.84 88.9 0)
@@ -410,6 +402,17 @@
 		)
 		(uuid "0d06c718-3bee-4b05-a1df-524d2702c2b2")
 	)
+	(hierarchical_label "arm_dir_6"
+		(shape bidirectional)
+		(at 116.84 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "307a3fef-df4c-4a3e-ba54-97974279bc37")
+	)
 	(hierarchical_label "arm_dir_2"
 		(shape bidirectional)
 		(at 116.84 50.8 0)
@@ -465,6 +468,17 @@
 		)
 		(uuid "c007f0b8-bcf9-45cb-bfa6-f8c6270b31da")
 	)
+	(hierarchical_label "arm_pwm_6"
+		(shape bidirectional)
+		(at 116.84 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cde64bdf-bb1b-4b0d-8f40-3ed4fc628b04")
+	)
 	(hierarchical_label "arm_pwm_3"
 		(shape bidirectional)
 		(at 116.84 60.96 0)
@@ -502,7 +516,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_Xinya_XY308-2.54-5P_1x05_P2.54mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical"
 			(at 111.76 83.82 0)
 			(effects
 				(font
@@ -579,7 +593,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_Xinya_XY308-2.54-5P_1x05_P2.54mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical"
 			(at 111.76 48.26 0)
 			(effects
 				(font
@@ -656,7 +670,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_Xinya_XY308-2.54-5P_1x05_P2.54mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical"
 			(at 111.76 66.04 0)
 			(effects
 				(font
