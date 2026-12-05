@@ -1,0 +1,18 @@
+# KiCad backups, autosaves and lock files
+*-backups/
+_autosave-*
+\#auto_saved_files\#
+~*.lck
+*.lck
+*.bak
+*-bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# KiCad caches and per-user state
+fp-info-cache
+*.kicad_prl
+
+# Output of local checks
+*-drc.rpt
+*-erc.rpt
